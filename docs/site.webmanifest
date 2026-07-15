@@ -1,0 +1,9 @@
+{
+  "name": "History Learning Atlas",
+  "short_name": "History Atlas",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080a0e",
+  "theme_color": "#10151e",
+  "icons": []
+}
