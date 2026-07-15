@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this history learning database, please cite it."
+title: "History Learning Atlas"
+type: dataset
+authors:
+  - family-names: "Tan"
+    given-names: "Inertia"
+version: 1.0.0
+date-released: 2026-07-15
+repository-code: "https://github.com/Inertia77/history-learning-atlas"
+url: "https://inertia77.github.io/history-learning-atlas/"
+license: CC-BY-SA-4.0
