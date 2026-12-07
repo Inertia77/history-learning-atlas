@@ -1,3 +1,9 @@
+<!-- INERTIA-LIFECYCLE:START -->
+> **Project lifecycle / 项目生命周期：`MAINTENANCE` · 按需维护**  
+> 保留历史学习网站；有资料纠错、学习内容扩充或功能需求时更新，重视可复核史料。  
+> 状态确认日期：2026-12-08 (JST)。此标记为维护约定，不改变 GitHub 仓库设置。
+<!-- INERTIA-LIFECYCLE:END -->
+
 # History Learning Atlas
 
 > 世界历史统治者与政府首脑学习图鉴
