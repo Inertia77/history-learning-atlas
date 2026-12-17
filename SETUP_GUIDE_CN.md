@@ -17,7 +17,7 @@
 把 `history-learning-atlas-ready.zip` 解压到：
 
 ```text
-C:\Users\你的用户名\GitHub\history-learning-atlas
+%USERPROFILE%\GitHub\history-learning-atlas
 ```
 
 确保解压后目录根部能直接看到 `README.md`、`docs`、`.github`，不要多套一层同名文件夹。
